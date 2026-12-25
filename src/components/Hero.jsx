@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { ArrowRight, Briefcase, Clock, GraduationCap, Mail } from 'lucide-react'
 
-// The photo lives at public/images/asna.webp. If it's missing, initials show instead.
+// The photo lives at public/images/asna.png (background removed, circular crop).
+// If it's missing, initials show instead.
 export default function Hero() {
   const [photoMissing, setPhotoMissing] = useState(false)
 
@@ -53,7 +54,7 @@ export default function Hero() {
         ) : (
           <img
             className="photo"
-            src="/images/asna.webp"
+            src="/images/asna.png"
             alt="Asna Farooqui"
             onError={() => setPhotoMissing(true)}
           />

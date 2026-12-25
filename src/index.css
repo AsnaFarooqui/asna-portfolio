@@ -334,13 +334,16 @@ a {
   isolation: isolate;
   justify-self: center;
   width: min(100%, 400px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--sage);
 }
 
 .photo-wrap::before {
   content: '';
   position: absolute;
-  inset: 18px -18px -18px 18px;
-  border-radius: 20px;
+  inset: 14px -14px -14px 14px;
+  border-radius: 50%;
   background: var(--butter);
   z-index: -1;
 }
@@ -348,11 +351,9 @@ a {
 .photo {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
   object-fit: cover;
-  border-radius: 20px;
-  background: var(--sage);
-  border: 1px solid var(--rule);
+  border-radius: 50%;
 }
 
 .photo-initials {

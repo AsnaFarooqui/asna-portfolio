@@ -9,7 +9,7 @@ This file may end up in a public repository, so keep private details out of it.
 - `src/index.css`: styles, with the colours as variables at the top
 - `src/main.jsx`: entry point
 - `index.html`: the Vite HTML shell (fonts link and page title)
-- `public/images/`: the photo is `public/images/asna.webp` (if it's missing, initials show), and project screenshots go here too, referenced as `/images/file.png`
+- `public/images/`: the photo is `public/images/asna.png` (background removed, circular face crop, shown in a circle; if it's missing, initials show), and project screenshots go here too, referenced as `/images/file.png`
 - Icons come from `lucide-react`. Note that this library has no brand logos, so LinkedIn uses a text link with an arrow.
 
 It is a Vite + React project. Run `npm install` once, then `npm run dev` to preview, and `npm run build` for the production files in `dist/`.
