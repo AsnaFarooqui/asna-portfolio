@@ -5,6 +5,7 @@ import Projects from './components/Projects.jsx'
 import Experience from './components/Experience.jsx'
 import Skills from './components/Skills.jsx'
 import Education from './components/Education.jsx'
+import Interests from './components/Interests.jsx'
 import Contact from './components/Contact.jsx'
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Experience />
         <Skills />
         <Education />
+        <Interests />
         <Contact />
       </main>
       <footer className="footer">Asna Farooqui</footer>
