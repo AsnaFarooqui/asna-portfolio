@@ -1,6 +1,6 @@
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
-import Tools from './components/Tools.jsx'
+import Strengths from './components/Strengths.jsx'
 import Projects from './components/Projects.jsx'
 import Experience from './components/Experience.jsx'
 import Skills from './components/Skills.jsx'
@@ -9,20 +9,18 @@ import Contact from './components/Contact.jsx'
 
 export default function App() {
   return (
-    <div className="w">
+    <div className="page">
       <Nav />
-      <Hero />
-      <Tools />
       <main>
+        <Hero />
+        <Strengths />
         <Projects />
         <Experience />
-        <section id="skills" className="two">
-          <Skills />
-          <Education />
-        </section>
+        <Skills />
+        <Education />
         <Contact />
       </main>
-      <footer>Asna Farooqui</footer>
+      <footer className="footer">Asna Farooqui</footer>
     </div>
   )
 }

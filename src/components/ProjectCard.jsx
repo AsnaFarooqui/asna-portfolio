@@ -1,12 +1,16 @@
-export default function ProjectCard({ title, tags, description, points, background, art }) {
+export default function ProjectCard({ number, title, tags, description, points, visual }) {
   return (
-    <article>
-      <svg viewBox="0 0 340 210" style={{ background }} aria-hidden="true">
-        {art}
-      </svg>
-      <div>
+    <article className="project">
+      <div className="project-text">
+        <span className="project-number">{number}</span>
         <h3>{title}</h3>
-        <span className="tags">{tags}</span>
+        <div className="chip-row">
+          {tags.map((tag) => (
+            <span className="tag" key={tag}>
+              {tag}
+            </span>
+          ))}
+        </div>
         <p>{description}</p>
         <ul>
           {points.map((point) => (
@@ -14,6 +18,7 @@ export default function ProjectCard({ title, tags, description, points, backgrou
           ))}
         </ul>
       </div>
+      <div className="project-visual">{visual}</div>
     </article>
   )
 }

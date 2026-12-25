@@ -1,12 +1,31 @@
+import { GraduationCap } from 'lucide-react'
+import Reveal from './Reveal.jsx'
+
+const coursework = ['Business Intelligence', 'Data Warehousing', 'Data Models and Decisions']
+
 export default function Education() {
   return (
-    <div>
-      <h2>Education</h2>
-      <h3 style={{ marginTop: '20px' }}>BSc Computer Science</h3>
-      <p className="meta">Institute of Business Administration, Karachi, 2022 to 2026</p>
-      <p style={{ marginTop: '12px' }}>
-        Coursework includes Business Intelligence, Data Warehousing, and Data Models and Decisions.
-      </p>
-    </div>
+    <section className="section">
+      <Reveal>
+        <p className="kicker">Education</p>
+      </Reveal>
+      <Reveal className="education">
+        <span className="icon-badge">
+          <GraduationCap size={22} aria-hidden="true" />
+        </span>
+        <div>
+          <h2>BSc Computer Science</h2>
+          <p className="meta">Institute of Business Administration, Karachi, 2022 to 2026</p>
+          <p className="coursework-label">Coursework includes</p>
+          <div className="chip-row">
+            {coursework.map((course) => (
+              <span className="chip" key={course}>
+                {course}
+              </span>
+            ))}
+          </div>
+        </div>
+      </Reveal>
+    </section>
   )
 }
