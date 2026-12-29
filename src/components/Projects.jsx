@@ -94,7 +94,6 @@ const projects = [
       'My largest contribution was the semantic model, which tells the AI what the data means',
       'Covers ingestion, cleaning, modelling and analytics',
     ],
-    link: { href: 'https://github.com/SaadThaplawala/AskData', label: 'View team repository on GitHub' },
     visual: <AskDataVisual />,
   },
 ]
