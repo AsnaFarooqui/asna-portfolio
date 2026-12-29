@@ -35,5 +35,5 @@ It is a Vite + React project. Run `npm install` once, then `npm run dev` to prev
 
 ## To do
 - [ ] Replace the project visuals with real screenshots, with alt text (check for client or patient data first)
-- [ ] Add a GitHub link for each project, once that repository is cleaned up
+- [ ] Add a GitHub link for the healthcare dashboard, if it gets a repository (the other projects have links)
 - [ ] Put the site online, for example with GitHub Pages

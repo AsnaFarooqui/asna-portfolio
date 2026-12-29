@@ -4,6 +4,7 @@ import Reveal from './Reveal.jsx'
 
 const EMAIL = 'asnafarooqui4@gmail.com'
 const LINKEDIN = 'https://www.linkedin.com/in/asna-farooqui-683890254'
+const GITHUB = 'https://github.com/AsnaFarooqui'
 
 export default function Contact() {
   const [copied, setCopied] = useState(false)
@@ -40,6 +41,10 @@ export default function Contact() {
           </button>
           <a className="btn" href={LINKEDIN}>
             LinkedIn
+            <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
+          <a className="btn" href={GITHUB}>
+            GitHub
             <ArrowUpRight size={18} aria-hidden="true" />
           </a>
         </div>

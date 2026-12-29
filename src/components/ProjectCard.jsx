@@ -1,4 +1,6 @@
-export default function ProjectCard({ number, title, tags, description, points, visual }) {
+import { ArrowUpRight } from 'lucide-react'
+
+export default function ProjectCard({ number, title, tags, description, points, visual, link }) {
   return (
     <article className="project">
       <div className="project-text">
@@ -17,6 +19,12 @@ export default function ProjectCard({ number, title, tags, description, points, 
             <li key={point}>{point}</li>
           ))}
         </ul>
+        {link && (
+          <a className="project-link" href={link.href} aria-label={`${link.label}: ${title}`}>
+            {link.label}
+            <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
+        )}
       </div>
       <div className="project-visual">{visual}</div>
     </article>
